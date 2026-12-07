@@ -561,11 +561,6 @@
           "isMostOrdered": true
         },
         {
-          "name": "Nutty Buddy Smoothie",
-          "price": 310,
-          "description": "Nutritious mix of peanut butter, dark chocolate, curd, and cocoa on top."
-        },
-        {
           "name": "Avocado Coconut Smoothie",
           "price": 340,
           "customTag": "Trending"
